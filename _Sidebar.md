@@ -2,6 +2,7 @@
 
 **Guides**
 
+*   [Regenerating an image](Regenerating-an-image)
 *   [Cutting a release](Cutting-a-release)
 
 **Troubleshooting**
